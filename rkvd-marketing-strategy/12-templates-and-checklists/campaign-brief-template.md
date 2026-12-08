@@ -1,0 +1,21 @@
+# Campaign brief template
+
+- Business objective:
+- Target segment:
+- Geography:
+- Customer insight:
+- Offer:
+- Primary message:
+- Evidence/claims to support:
+- Channel and rationale:
+- Budget (management fee and media spend separated):
+- Landing page/contact path:
+- Conversion event:
+- Tracking/UTM plan:
+- Creative requirements:
+- Approval owner:
+- Test duration:
+- Primary KPI:
+- Guardrail KPI:
+- Stop/continue criteria:
+- Risks and exclusions:
